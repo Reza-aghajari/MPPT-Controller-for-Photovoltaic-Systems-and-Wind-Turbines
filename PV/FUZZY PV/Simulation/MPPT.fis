@@ -1,0 +1,89 @@
+[System]
+Name='MPPT'
+Type='sugeno'
+Version=2.0
+NumInputs=2
+NumOutputs=1
+NumRules=15
+AndMethod='prod'
+OrMethod='probor'
+ImpMethod='prod'
+AggMethod='sum'
+DefuzzMethod='wtaver'
+
+[Input1]
+Name='in1'
+Range=[0 75]
+NumMFs=15
+MF1='in1cluster1':'gaussmf',[10.6066017177982 75]
+MF2='in1cluster2':'gaussmf',[10.6066017177982 25]
+MF3='in1cluster3':'gaussmf',[10.6066017177982 0]
+MF4='in1cluster4':'gaussmf',[10.6066017177982 50]
+MF5='in1cluster5':'gaussmf',[10.6066017177982 0]
+MF6='in1cluster6':'gaussmf',[10.6066017177982 25]
+MF7='in1cluster7':'gaussmf',[10.6066017177982 50]
+MF8='in1cluster8':'gaussmf',[10.6066017177982 75]
+MF9='in1cluster9':'gaussmf',[10.6066017177982 75]
+MF10='in1cluster10':'gaussmf',[10.6066017177982 25]
+MF11='in1cluster11':'gaussmf',[10.6066017177982 0]
+MF12='in1cluster12':'gaussmf',[10.6066017177982 50]
+MF13='in1cluster13':'gaussmf',[10.6066017177982 50]
+MF14='in1cluster14':'gaussmf',[10.6066017177982 0]
+MF15='in1cluster15':'gaussmf',[10.6066017177982 25]
+
+[Input2]
+Name='in2'
+Range=[200 1000]
+NumMFs=15
+MF1='in2cluster1':'gaussmf',[113.137084989848 600]
+MF2='in2cluster2':'gaussmf',[113.137084989848 800]
+MF3='in2cluster3':'gaussmf',[113.137084989848 400]
+MF4='in2cluster4':'gaussmf',[113.137084989848 400]
+MF5='in2cluster5':'gaussmf',[113.137084989848 800]
+MF6='in2cluster6':'gaussmf',[113.137084989848 400]
+MF7='in2cluster7':'gaussmf',[113.137084989848 800]
+MF8='in2cluster8':'gaussmf',[113.137084989848 1000]
+MF9='in2cluster9':'gaussmf',[113.137084989848 200]
+MF10='in2cluster10':'gaussmf',[113.137084989848 200]
+MF11='in2cluster11':'gaussmf',[113.137084989848 1000]
+MF12='in2cluster12':'gaussmf',[113.137084989848 1000]
+MF13='in2cluster13':'gaussmf',[113.137084989848 200]
+MF14='in2cluster14':'gaussmf',[113.137084989848 200]
+MF15='in2cluster15':'gaussmf',[113.137084989848 1000]
+
+[Output1]
+Name='out1'
+Range=[27.87 40.58]
+NumMFs=15
+MF1='out1cluster1':'linear',[0.194343674756175 0.0239246174856772 0]
+MF2='out1cluster2':'linear',[0 0.0482235771213551 0]
+MF3='out1cluster3':'linear',[0 0.0943028145320873 -8.30058813427755]
+MF4='out1cluster4':'linear',[-0.110858813446266 0.0748496791226072 0]
+MF5='out1cluster5':'linear',[0 0.0535773665007147 0]
+MF6='out1cluster6':'linear',[-0.320840382626134 0.0859056668166232 0]
+MF7='out1cluster7':'linear',[0 0.0429660794286878 0]
+MF8='out1cluster8':'linear',[0 0.0287693905211804 0]
+MF9='out1cluster9':'linear',[0.302587164271031 0.0245110483656192 0]
+MF10='out1cluster10':'linear',[0 0.210525288720773 0]
+MF11='out1cluster11':'linear',[0 0.0378800009059432 0]
+MF12='out1cluster12':'linear',[0 0.0308702564069551 0]
+MF13='out1cluster13':'linear',[0 0.184910859083522 0]
+MF14='out1cluster14':'linear',[0 0.230852971153063 0]
+MF15='out1cluster15':'linear',[0 0.0340408800933916 0]
+
+[Rules]
+1 1, 1 (1) : 1
+2 2, 2 (1) : 1
+3 3, 3 (1) : 1
+4 4, 4 (1) : 1
+5 5, 5 (1) : 1
+6 6, 6 (1) : 1
+7 7, 7 (1) : 1
+8 8, 8 (1) : 1
+9 9, 9 (1) : 1
+10 10, 10 (1) : 1
+11 11, 11 (1) : 1
+12 12, 12 (1) : 1
+13 13, 13 (1) : 1
+14 14, 14 (1) : 1
+15 15, 15 (1) : 1

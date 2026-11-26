@@ -1,0 +1,39 @@
+[System]
+Name='PSF'
+Type='sugeno'
+Version=2.0
+NumInputs=1
+NumOutputs=1
+NumRules=5
+AndMethod='prod'
+OrMethod='probor'
+ImpMethod='prod'
+AggMethod='sum'
+DefuzzMethod='wtaver'
+
+[Input1]
+Name='in1'
+Range=[0.063 1.067]
+NumMFs=5
+MF1='in1cluster1':'gaussmf',[0.0887419010389117 0.157]
+MF2='in1cluster2':'gaussmf',[0.0887419010389117 0.36]
+MF3='in1cluster3':'gaussmf',[0.0887419010389117 0.605]
+MF4='in1cluster4':'gaussmf',[0.0887419010389117 0.085]
+MF5='in1cluster5':'gaussmf',[0.0887419010389117 0.935]
+
+[Output1]
+Name='out1'
+Range=[0.6 1.44]
+NumMFs=5
+MF1='out1cluster1':'linear',[2.06398358588448 0.126383689430803]
+MF2='out1cluster2':'linear',[0.749752458742756 0.75067122957346]
+MF3='out1cluster3':'linear',[0.634684926294929 0.815037791187733]
+MF4='out1cluster4':'linear',[4.78230017421729 0.502946051954464]
+MF5='out1cluster5':'linear',[0.481523144274426 0.927352556615317]
+
+[Rules]
+1, 1 (1) : 1
+2, 2 (1) : 1
+3, 3 (1) : 1
+4, 4 (1) : 1
+5, 5 (1) : 1
